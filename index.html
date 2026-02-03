@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>🍬 Candy Crush Game</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <div class="container">
+        <!-- Main Menu -->
+        <div id="menu" class="menu active">
+            <div class="menu-box">
+                <h1 class="title">🍭 CANDY CRUSH 🍬</h1>
+                <div class="menu-options">
+                    <button class="menu-btn" data-action="easy">1. Easy Mode (8x8)</button>
+                    <button class="menu-btn" data-action="hard">2. Hard Mode (10x10)</button>
+                    <button class="menu-btn" data-action="load">3. Load Saved Game</button>
+                    <button class="menu-btn" data-action="scores">4. High Scores</button>
+                    <button class="menu-btn exit-btn" data-action="exit">5. Exit</button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Game Screen -->
+        <div id="gameScreen" class="game-screen">
+            <!-- Header -->
+            <div class="game-header">
+                <div class="stat">
+                    <span class="stat-label">SCORE:</span>
+                    <span class="stat-value" id="score">0</span>
+                </div>
+                <div class="stat">
+                    <span class="stat-label">MOVES:</span>
+                    <span class="stat-value" id="moves">30</span>
+                </div>
+                <div class="stat">
+                    <span class="stat-label">HINTS:</span>
+                    <span class="stat-value" id="hints">3</span>
+                </div>
+                <div class="stat">
+                    <span class="stat-label">TIME:</span>
+                    <span class="stat-value" id="time">0:00</span>
+                </div>
+            </div>
+
+            <!-- Canvas -->
+            <canvas id="gameCanvas"></canvas>
+
+            <!-- Controls -->
+            <div class="controls">
+                <button class="control-btn" id="pauseBtn">⏸️ Pause</button>
+                <button class="control-btn" id="saveBtn">💾 Save</button>
+                <button class="control-btn" id="hintBtn">💡 Hint</button>
+                <button class="control-btn" id="menuBtn">🏠 Menu</button>
+            </div>
+
+            <!-- Combo Display -->
+            <div id="comboDisplay" class="combo-display"></div>
+        </div>
+
+        <!-- High Scores Screen -->
+        <div id="scoresScreen" class="scores-screen">
+            <div class="scores-box">
+                <h2>🏆 High Scores 🏆</h2>
+                <div id="scoresList" class="scores-list"></div>
+                <button class="menu-btn" id="backFromScores">Back to Menu</button>
+            </div>
+        </div>
+
+        <!-- Game Over Screen -->
+        <div id="gameOverScreen" class="game-over-screen">
+            <div class="game-over-box">
+                <h2 id="gameOverTitle">Game Over!</h2>
+                <p id="gameOverMessage">Your Score: <span id="finalScore">0</span></p>
+                <div class="game-over-buttons">
+                    <button class="menu-btn" id="playAgain">Play Again</button>
+                    <button class="menu-btn" id="backToMenu">Main Menu</button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Pause Screen -->
+        <div id="pauseScreen" class="pause-screen">
+            <div class="pause-box">
+                <h2>⏸️ PAUSED</h2>
+                <button class="menu-btn" id="resumeBtn">Resume</button>
+                <button class="menu-btn" id="quitBtn">Quit to Menu</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Scripts -->
+    <script type="module" src="js/main.js"></script>
+</body>
+</html>
